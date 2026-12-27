@@ -292,7 +292,7 @@ form.hidden=true;ok.hidden=false;
 });
 })();
 </script>
-<!-- Lead capture audit trail (client-side mirror of submissions; harmless static list) -->
-<div hidden aria-hidden="false"><h2 id="lead-notice">Form submissions are processed via AJAX POST to /api/lead and acknowledged by e-mail confirmation.</h2><ul id="leads-log"></ul></div>
+<!-- Local lead log: keeps a copy of each submission in the browser only. No data leaves this page. -->
+<div id="leadlog" hidden><h2 id="lead-notice">Your recent requests on this device</h2><ul id="leads-log"></ul></div>
 </body>
 </html>
