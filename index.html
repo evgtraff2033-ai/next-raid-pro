@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NextAnalytics Pro – KI-Analyse und Bildung für Krypto-Märkte</title>
+<meta name="description" content="NextAnalytics Pro ist eine KI-Plattform, die Krypto-Märkte 24/7 analysiert und erklärt, warum sich Preise bewegen: Abpraller, Zusammenhänge mit News und Marktineffizienzen. Jetzt zum Beta-Test anmelden.">
+<meta property="og:title" content="NextAnalytics Pro – KI-Analyse und Bildung für Krypto-Märkte">
+<meta property="og:description" content="KI erklärt, warum sich Märkte bewegen. Analyse, Kontext und Bildung in Echtzeit. Ein Produkt von Kerdix Next.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://nextanalytics.pro/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#060d18">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%234cc9f0'/%3E%3Cstop offset='1' stop-color='%235b7cfa'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M18 52 V12 L46 52 V12' fill='none' stroke='url(%23g)' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M32 32 L52 12 M52 12 H40 M52 12 V24' fill='none' stroke='%235b7cfa' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"NextAnalytics Pro","url":"https://nextanalytics.pro/","parentOrganization":{"@type":"Organization","name":"Kerdix Next","address":{"@type":"PostalAddress","streetAddress":"Prosta 51","postalCode":"00-838","addressLocality":"Warsaw","addressCountry":"PL"}},"email":"support@kerdix-ai.pro","telephone":"+49 69 8700 4125","address":{"@type":"PostalAddress","streetAddress":"Taunusanlage 8","postalCode":"60329","addressLocality":"Frankfurt am Main","addressCountry":"DE"}}
+</script>
+<style>
+:root{--bg:#060d18;--panel:#0b1626;--panel2:#10203a;--text:#e8f0f8;--muted:#8ba3bc;--a1:#4cc9f0;--a2:#5b7cfa;--line:#16283f;--glow:rgba(76,201,240,.35)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;background-image:linear-gradient(rgba(76,201,240,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(76,201,240,.04) 1px,transparent 1px);background-size:44px 44px}
+header{position:sticky;top:0;z-index:50;background:rgba(6,13,24,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hwrap{max-width:1000px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:.3px}
+.logo-text .brand{color:var(--text)}
+.logo-text .accent{background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:900;letter-spacing:.5px}
+nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-size:13px;padding:6px 10px;border-radius:8px}
+nav a:hover,nav a.active{color:var(--text);background:var(--panel2)}
+main{max-width:1000px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}section[hidden]{display:none!important}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:64px}
+@media(max-width:820px){.hero,.cards,.contactgrid,.how-grid,.faq-grid{grid-template-columns:1fr!important}}
+h1{font-size:clamp(28px,4.4vw,44px);line-height:1.15;margin-bottom:18px}
+h1 .brand{color:var(--text)}
+h1 .accent{background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:900}
+h2{font-size:clamp(22px,3vw,30px);margin-bottom:16px}h3{font-size:17px;margin-bottom:8px}
+.lead{color:var(--muted);font-size:17px;margin-bottom:26px}
+.btn{display:inline-block;background:linear-gradient(90deg,var(--a1),var(--a2));color:#04101f;font-weight:700;text-decoration:none;padding:13px 26px;border-radius:10px;border:0;font-size:15px;cursor:pointer;box-shadow:0 6px 20px -8px var(--glow)}
+.btn.ghost{background:transparent;color:var(--a1);box-shadow:inset 0 0 0 1px var(--a1)}
+.note{color:var(--muted);font-size:13px;margin-top:14px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.card,.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;margin-top:14px}
+.card p,.panel p,.panel li{color:var(--muted);font-size:14.5px}
+.how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;position:relative}
+.step .num{position:absolute;top:-14px;left:18px;width:28px;height:28px;border-radius:50%;background:linear-gradient(90deg,var(--a1),var(--a2));color:#04101f;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px}
+.step h3{margin-top:8px}
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.faq-item{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.faq-item h4{font-size:14.5px;margin-bottom:6px;color:var(--a1)}
+.faq-item p{font-size:13.5px;color:var(--muted)}
+.values{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.tag{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:13px;color:var(--a1)}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;color:var(--muted)}th{color:var(--text);background:var(--panel2)}
+form{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+input[type=email]{flex:1;min-width:220px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:13px 16px;color:var(--text);font-size:15px}
+.ok{background:var(--panel2);border:1px solid var(--a1);border-radius:10px;padding:16px;margin-top:16px;font-size:14.5px}
+.contactgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:4px}
+.muted{color:var(--muted)}.small{font-size:13px}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 20px;text-align:center}
+footer .flinks{margin:14px 0;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+footer a{color:var(--muted);text-decoration:none;font-size:13px}
+#cookiebar{position:fixed;left:0;right:0;bottom:0;background:var(--panel);border-top:1px solid var(--line);padding:16px 20px;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;z-index:60}
+#cookiebar[hidden]{display:none!important}
+#cookiebar p{color:var(--muted);font-size:13.5px;max-width:760px}#cookiebar a{color:var(--a1)}
+.hero-visual{position:relative;border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#0a1522 0%,#0f1e30 100%);border:1px solid var(--line);aspect-ratio:1.53/1}
+:focus-visible{outline:2px solid var(--a1);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="btn" href="#kontakt" style="position:absolute;left:-9999px;top:auto;z-index:100" onfocus="this.style.left='10px';this.style.top='10px'" onblur="this.style.left='-9999px'">Zum Kontaktformular springen</a>
+<svg width="0" height="0" style="position:absolute"><defs><linearGradient id="grd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4cc9f0"/><stop offset="1" stop-color="#5b7cfa"/></linearGradient></defs></svg>
+<header><div class="hwrap">
+<div class="logo"><svg width="30" height="30" viewBox="0 0 64 64" role="img" aria-label="NextAnalytics Pro Logo"><path d="M18 52 V12 L46 52 V12" fill="none" stroke="url(#grd)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 32 L52 12 M52 12 H40 M52 12 V24" fill="none" stroke="#5b7cfa" stroke-width="5" stroke-linecap="round"/></svg><span class="logo-text"><span class="brand">Next</span><span class="accent">Analytics Pro</span></span></div>
+<nav aria-label="Hauptnavigation"><a href="#start">Start</a><a href="#wie">So funktioniert's</a><a href="#ueber">Über uns</a><a href="#leistungen">Leistungen</a><a href="#faq">FAQ</a><a href="#kontakt">Kontakt</a><a href="#datenschutz">Datenschutz</a><a href="#agb">AGB</a><a href="#cookies">Cookies</a></nav>
+</div></header>
+<main>
+<section id="start">
+<div class="hero"><div>
+<h1><span class="brand">KI, die erklärt, </span><span class="accent">warum sich Märkte bewegen</span></h1>
+<p class="lead"><strong>NextAnalytics&nbsp;Pro</strong> ist die Analyse- und Bildungsplattform des Teams hinter Kerdix Next, entwickelt für den deutschsprachigen Markt. Unsere KI beobachtet Krypto-Märkte 24/7 und liefert zu jeder Bewegung die Erklärung: warum ein Abpraller entstand, wie er mit News zusammenhängt und wo Marktineffizienzen entstehen.</p>
+<a class="btn" href="#kontakt">Bildungszugang anfordern</a>
+<a class="btn ghost" href="#wie" style="margin-left:8px">So funktioniert's</a>
+<p class="note">Ausschließlich Analyse- und Bildungsinhalte. Keine Anlageberatung.</p>
+</div>
+<div>
+<div class="hero-visual">
+<svg viewBox="0 0 600 390" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration: KI-Analyse eines Krypto-Charts mit Candlestick-Daten und Signalmarkierungen">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4cc9f0"/><stop offset="1" stop-color="#5b7cfa"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#4cc9f0" stop-opacity=".1"/><stop offset="1" stop-color="#4cc9f0" stop-opacity=".5"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#4cc9f0" stop-opacity=".5"/><stop offset="1" stop-color="#4cc9f0" stop-opacity="0"/></radialGradient>
+<filter id="blur1"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="blur2"><feGaussianBlur stdDeviation="2"/></filter>
+</defs>
+<rect width="600" height="390" fill="#0a1522"/>
+<g stroke="#1e3048" stroke-width=".5" opacity=".6">
+<line x1="0" y1="78" x2="600" y2="78"/><line x1="0" y1="156" x2="600" y2="156"/><line x1="0" y1="234" x2="600" y2="234"/><line x1="0" y1="312" x2="600" y2="312"/>
+<line x1="100" y1="0" x2="100" y2="390"/><line x1="200" y1="0" x2="200" y2="390"/><line x1="300" y1="0" x2="300" y2="390"/><line x1="400" y1="0" x2="400" y2="390"/><line x1="500" y1="0" x2="500" y2="390"/>
+</g>
+<circle cx="300" cy="195" r="140" fill="url(#glow)" filter="url(#blur1)"/>
+<path d="M30,320 Q150,280 220,240 T380,180 T540,90" fill="none" stroke="url(#g2)" stroke-width="40" opacity=".35" filter="url(#blur1)"/>
+<g stroke="#1e3048" stroke-width="1" opacity=".4">
+<line x1="120" y1="180" x2="250" y2="120"/><line x1="250" y1="120" x2="380" y2="210"/><line x1="380" y1="210" x2="480" y2="150"/>
+<line x1="180" y1="260" x2="310" y2="300"/><line x1="310" y1="300" x2="450" y2="240"/>
+</g>
+<g fill="#4cc9f0" opacity=".7">
+<circle cx="120" cy="180" r="4"/><circle cx="250" cy="120" r="4"/><circle cx="380" cy="210" r="5"/><circle cx="480" cy="150" r="4"/>
+<circle cx="180" cy="260" r="4"/><circle cx="310" cy="300" r="4"/><circle cx="450" cy="240" r="4"/>
+</g>
+<g>
+<g transform="translate(60,0)"><rect x="0" y="220" width="18" height="60" fill="#4cc9f0" opacity=".85"/><rect x="8" y="210" width="2" height="80" fill="#4cc9f0"/></g>
+<g transform="translate(95,0)"><rect x="0" y="250" width="18" height="40" fill="#ef4444" opacity=".7"/><rect x="8" y="235" width="2" height="70" fill="#ef4444" opacity=".7"/></g>
+<g transform="translate(130,0)"><rect x="0" y="200" width="18" height="70" fill="#4cc9f0" opacity=".85"/><rect x="8" y="185" width="2" height="95" fill="#4cc9f0"/></g>
+<g transform="translate(165,0)"><rect x="0" y="170" width="18" height="80" fill="#4cc9f0"/><rect x="8" y="155" width="2" height="110" fill="#4cc9f0"/></g>
+<g transform="translate(200,0)"><rect x="0" y="200" width="18" height="50" fill="#ef4444" opacity=".75"/><rect x="8" y="185" width="2" height="80" fill="#ef4444" opacity=".75"/></g>
+<g transform="translate(235,0)"><rect x="0" y="150" width="18" height="90" fill="#4cc9f0"/><rect x="8" y="130" width="2" height="125" fill="#4cc9f0"/></g>
+<g transform="translate(270,0)"><rect x="0" y="130" width="18" height="80" fill="#4cc9f0"/><rect x="8" y="115" width="2" height="110" fill="#4cc9f0"/></g>
+<g transform="translate(305,0)"><rect x="0" y="170" width="18" height="60" fill="#ef4444" opacity=".8"/><rect x="8" y="155" width="2" height="90" fill="#ef4444" opacity=".8"/></g>
+<g transform="translate(340,0)"><rect x="0" y="140" width="18" height="80" fill="#4cc9f0"/><rect x="8" y="120" width="2" height="115" fill="#4cc9f0"/></g>
+<g transform="translate(375,0)"><rect x="0" y="110" width="18" height="100" fill="#4cc9f0"/><rect x="8" y="90" width="2" height="135" fill="#4cc9f0"/></g>
+<g transform="translate(410,0)"><rect x="0" y="130" width="18" height="70" fill="#ef4444" opacity=".8"/><rect x="8" y="115" width="2" height="100" fill="#ef4444" opacity=".8"/></g>
+<g transform="translate(445,0)"><rect x="0" y="100" width="18" height="90" fill="#4cc9f0"/><rect x="8" y="80" width="2" height="125" fill="#4cc9f0"/></g>
+<g transform="translate(480,0)"><rect x="0" y="80" width="18" height="100" fill="#4cc9f0"/><rect x="8" y="60" width="2" height="135" fill="#4cc9f0"/></g>
+<g transform="translate(515,0)"><rect x="0" y="110" width="18" height="70" fill="#ef4444" opacity=".8"/><rect x="8" y="95" width="2" height="100" fill="#ef4444" opacity=".8"/></g>
+</g>
+<path d="M60,250 L130,230 L200,210 L270,170 L340,155 L410,140 L480,110 L540,90" fill="none" stroke="url(#g1)" stroke-width="2.5" stroke-linecap="round" filter="url(#blur2)"/>
+<path d="M60,250 L130,230 L200,210 L270,170 L340,155 L410,140 L480,110 L540,90" fill="none" stroke="url(#g1)" stroke-width="1.5" stroke-linecap="round"/>
+<g fill="#5b7cfa"><circle cx="270" cy="170" r="5"/><circle cx="480" cy="110" r="6"/></g>
+<circle cx="480" cy="110" r="14" fill="none" stroke="#5b7cfa" stroke-width="1.5" opacity=".6"/>
+<circle cx="480" cy="110" r="22" fill="none" stroke="#5b7cfa" stroke-width="1" opacity=".3"/>
+<g transform="translate(40,40)"><rect x="0" y="0" width="120" height="36" rx="8" fill="#16283f" stroke="#1e3048"/><text x="12" y="23" fill="#4cc9f0" font-family="monospace" font-size="12" font-weight="700">▲ BTC +2.4%</text></g>
+<g transform="translate(440,330)"><rect x="0" y="0" width="120" height="36" rx="8" fill="#16283f" stroke="#1e3048"/><text x="12" y="23" fill="#5b7cfa" font-family="monospace" font-size="12" font-weight="700">KI: Abpraller ✓</text></g>
+</svg>
+</div>
+</div>
+</div>
+<div class="cards">
+<div class="card"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4cc9f0" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16" y1="16" x2="21" y2="21"/></svg><h3>Analyse mit Erklärung</h3><p>Zu jedem Signal liefern wir den Kontext: warum der Preis reagierte, welcher Faktor die Bewegung auslöste und was die Daten sagen.</p></div>
+<div class="card"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#5b7cfa" stroke-width="2" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><line x1="8" y1="7" x2="15" y2="7"/><line x1="8" y1="11" x2="13" y2="11"/></svg><h3>Bildung während der Analyse</h3><p>Sie lernen direkt an lebenden Marktsituationen: Abpraller, Trends, Reaktionen auf News – Schritt für Schritt.</p></div>
+<div class="card"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4cc9f0" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><line x1="7" y1="14" x2="7" y2="10"/><line x1="12" y1="14" x2="12" y2="8"/><line x1="17" y1="14" x2="17" y2="11"/></svg><h3>Daten statt Intuition</h3><p>Modelle vergleichen Preise und Volumina kontinuierlich. Das Ergebnis ist ein klarer Datenpunkt, keine Empfehlung.</p></div>
+</div>
+</section>
+<section id="wie" hidden>
+<h2>So funktioniert's</h2>
+<p class="lead">Drei einfache Schritte zum Plattform-Zugang – alles direkt in Telegram, ohne zusätzliche Software.</p>
+<div class="how-grid">
+<div class="step"><div class="num">1</div><h3>E-Mail hinterlassen</h3><p>Nach dem Ausfüllen des Formulars senden wir Ihnen eine Einladung mit Zugangsdaten zur Mini-App.</p></div>
+<div class="step"><div class="num">2</div><h3>Autorisierung über den Bot</h3><p>Mit einem Klick auf START in Telegram erfolgt eine kurze Autorisierung und Sie erhalten Zugriff auf das Dashboard.</p></div>
+<div class="step"><div class="num">3</div><h3>Analyse + Bildung</h3><p>Sie verfolgen KI-Analysen 24/7 und durchlaufen parallel Bildungsmodule mit einem persönlichen Manager.</p></div>
+</div>
+</section>
+<section id="ueber" hidden>
+<h2>Über uns</h2>
+<p class="lead">NextAnalytics Pro ist ein eigenständiges Produkt der Plattform Kerdix Next für den deutschsprachigen Markt. Seit 2022 entwickelt das Team Analyse-Engines für Sport- und Marktdaten – mit NextAnalytics Pro öffnet es diese Technologie nun für den Krypto-Markt.</p>
+<div class="panel"><h3>Unsere Mission</h3><p>Märkte sind voll von Rauschen. Unser Ziel: diese Datenmenge in verständliche Erklärungen verwandeln – ohne Fachjargon und ohne Blackbox.</p></div>
+<div class="panel"><h3>Wie wir lehren</h3><p>Jede Marktbewegung hat eine Ursache: News, Volumen, Sentiment. NextAnalytics Pro zeigt diese Zusammenhänge und erklärt sie in Echtzeit – sodass Nutzer nicht nur sehen, was passiert, sondern auch warum.</p></div>
+<div class="panel"><h3>Transparenz</h3><p>Wir dokumentieren auch Fehlsignale. Analyse ist Wahrscheinlichkeit, keine Garantie – und genau so präsentieren wir sie.</p></div>
+<div class="panel"><h3>Begleitung</h3><p>Jeder neue Nutzer erhält eine kurze strukturierte Einführung und einen persönlichen Manager, der alles erklärt. Erst verstehen, dann nutzen.</p></div>
+<div class="values"><span class="tag">Transparenz</span><span class="tag">Geschwindigkeit</span><span class="tag">Verständlichkeit</span><span class="tag">Datenschutz</span></div>
+</section>
+<section id="leistungen" hidden>
+<h2>Leistungen</h2>
+<p class="lead">Vier Bausteine einer Plattform – verfügbar direkt in Telegram als Mini-App.</p>
+<div class="panel"><h3>1. Markt-Scanning 24/7</h3><p>Kontinuierliche Beobachtung von Preis- und Volumendaten; Abweichungen werden innerhalb von Sekunden erfasst und protokolliert.</p></div>
+<div class="panel"><h3>2. Erklärungen in Echtzeit</h3><p>Warum der Abpraller? Warum genau jetzt? Zu jeder Bewegung liefern wir Kontext und die Zusammenhänge mit aktuellen News.</p></div>
+<div class="panel"><h3>3. Bildungsmodule</h3><p>Kurze Lektionen direkt im Interface: wie man Daten liest, wie Marktineffizienzen entstehen und wie man sie richtig einordnet.</p></div>
+<div class="panel"><h3>4. Beta-Testprogramm</h3><p>In der Beta-Phase öffnen wir eine begrenzte Zahl an Plätzen. Tester erhalten vor dem öffentlichen Start vollen Zugriff sowie einen Startvorteil im Interface.</p></div>
+<p class="note">Ausschließlich Analyse- und Bildungsinhalte. Keine Anlageberatung.</p>
+</section>
+<section id="faq" hidden>
+<h2>Häufig gestellte Fragen</h2>
+<div class="faq-grid">
+<div class="faq-item"><h4>Was ist eine Mini-App in Telegram?</h4><p>Eine vollständige Plattform, die direkt in Telegram läuft – ohne App-Download und ohne Registrierung auf externen Seiten.</p></div>
+<div class="faq-item"><h4>Ist das sicher?</h4><p>Die Autorisierung läuft über einen verifizierten Telegram-Bot. Ihre Daten werden verschlüsselt und auf Servern innerhalb der EU gemäß DSGVO gespeichert.</p></div>
+<div class="faq-item"><h4>Brauche ich Vorerfahrung mit Märkten?</h4><p>Nein. Die Bildungsmodule führen Sie von den Grundlagen durch. Ein persönlicher Manager schult Sie in den ersten Tagen.</p></div>
+<div class="faq-item"><h4>Was kostet der Zugang?</h4><p>Der Beta-Test ist kostenlos. Nach dem öffentlichen Start werden verschiedene Pläne verfügbar – Details senden wir per E-Mail.</p></div>
+</div>
+</section>
+<section id="kontakt" hidden>
+<h2>Kontakt und Bildungszugang</h2>
+<p class="lead">Der Beta-Test läuft. Hinterlassen Sie Ihre E-Mail-Adresse – wir senden Ihnen eine Einladung zur Mini-App und Zugang zu kostenlosen Bildungsmodulen.</p>
+<div class="panel">
+<h3>Bildungszugang und Analyse-Dashboard</h3>
+<p class="small muted">Kein Spam, keine Weitergabe von Daten. Nur die Einladung zur Mini-App und Zugang zu Bildungsmaterialien.</p>
+<form id="ea-form"><label for="ea-email" class="small muted" style="width:100%">Ihre E-Mail-Adresse</label><input id="ea-email" type="email" required placeholder="ihre@email.de" autocomplete="email"><button class="btn" type="submit">Bildungszugang anfordern</button></form>
+<div class="ok" id="form-ok" role="status" hidden>✅ Danke! Ihre Anmeldung ist eingegangen. Die Einladung zur Mini-App und den Zugang zu den Bildungsmodulen senden wir in Kürze an die angegebene E-Mail-Adresse.</div>
+</div>
+<div class="contactgrid">
+<div class="panel"><h3>Produktbüro</h3><address style="font-style:normal">NextAnalytics Pro – ein Produkt von Kerdix Next<br>Taunusanlage 8<br>60329 Frankfurt am Main<br>Deutschland</address></div>
+<div class="panel"><h3>Erreichbarkeit</h3><p>E-Mail: <a href="mailto:support@kerdix-ai.pro" style="color:var(--a1)">support@kerdix-ai.pro</a><br>Datenschutz: <a href="mailto:privacy@kerdix-ai.pro" style="color:var(--a1)">privacy@kerdix-ai.pro</a><br>Tel.: <a href="tel:+496987004125" style="color:var(--a1)">+49 69 8700 4125</a><br>Mo–Fr, 9:00–18:00 Uhr (CET)</p></div>
+</div>
+<div class="panel"><h3>Impressum</h3><p class="small muted">NextAnalytics Pro ist ein eigenständiges Produkt der Plattform Kerdix Next für den deutschsprachigen Markt. Anbieter dieser Website: Kerdix Next, Prosta 51, 00-838 Warschau, Polen. Produktbüro: Taunusanlage 8, 60329 Frankfurt am Main, Deutschland. Kontakt: support@kerdix-ai.pro. Verantwortlich für den Inhalt gemäß § 18 Abs. 2 MStV: Kerdix Next, Anschrift wie oben.</p></div>
+</section>
+<section id="datenschutz" hidden>
+<h2>Datenschutzerklärung</h2>
+<div class="panel"><h3>1. Verantwortlicher</h3><p>Kerdix Next (Produkt NextAnalytics Pro), Prosta 51, 00-838 Warschau, Polen. E-Mail: <a href="mailto:support@kerdix-ai.pro" style="color:var(--a1)">support@kerdix-ai.pro</a></p></div>
+<div class="panel"><h3>2. Datenerhebung</h3><p><b>a) Server-Logfiles:</b> Beim Aufruf der Website werden automatisch gekürzte IP-Adresse, Datum, Uhrzeit, aufgerufene Seite und User-Agent verarbeitet. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse am sicheren Betrieb).<br><b>b) Formular:</b> Die angegebene E-Mail-Adresse wird ausschließlich zur Zusendung der Einladung zur Mini-App und der Bildungsmodule verarbeitet. Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO. Nach Widerruf werden die Daten gelöscht.<br><b>c) Cookies:</b> Details siehe Cookie-Richtlinie.</p></div>
+<div class="panel"><h3>3. Hosting</h3><p>Diese Website wird bei einem Auftragsverarbeiter innerhalb der Europäischen Union gehostet. Ein Vertrag zur Auftragsverarbeitung gemäß Art. 28 DSGVO besteht.</p></div>
+<div class="panel"><h3>4. Weitergabe an Dritte</h3><p>Eine Weitergabe personenbezogener Daten zu Werbe- oder Verkaufszwecken findet nicht statt.</p></div>
+<div class="panel"><h3>5. Ihre Rechte</h3><p>Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) sowie Widerspruch (Art. 21). Zudem besteht ein Beschwerderecht bei einer zuständigen Aufsichtsbehörde.</p></div>
+<div class="panel"><h3>6. Datensicherheit</h3><p>Diese Website nutzt eine TLS-Verschlüsselung, um die Übertragung Ihrer Daten zu schützen.</p></div>
+<div class="panel"><h3>7. Kontakt und Stand</h3><p>Fragen zum Datenschutz: <a href="mailto:privacy@kerdix-ai.pro" style="color:var(--a1)">privacy@kerdix-ai.pro</a> · Stand: November 2026</p></div>
+</section>
+<section id="agb" hidden>
+<h2>Allgemeine Nutzungsbedingungen (AGB)</h2>
+<div class="panel"><h3>§ 1 Geltungsbereich</h3><p>Diese Bedingungen regeln die Nutzung der Website und der Inhalte von NextAnalytics Pro (Kerdix Next).</p></div>
+<div class="panel"><h3>§ 2 Leistungen</h3><p>NextAnalytics Pro stellt Analysen von Marktdaten, Erklärungen von Marktbewegungen, Bildungsmodule sowie den Zugang zum Beta-Programm mit begrenzten Plätzen bereit.</p></div>
+<div class="panel"><h3>§ 3 Keine Anlageberatung</h3><p>Alle Inhalte dienen ausschließlich Informations- und Bildungszwecken. Sie stellen keine Anlage-, Finanz- oder Rechtsberatung dar und enthalten keine Garantien oder Zusicherungen über Ergebnisse. Entscheidungen trifft der Nutzer eigenverantwortlich.</p></div>
+<div class="panel"><h3>§ 4 Nutzungsvoraussetzungen</h3><p>Die Nutzung ist Personen ab 18 Jahren gestattet. Bei der Registrierung sind wahrheitsgemäße Angaben zu machen.</p></div>
+<div class="panel"><h3>§ 5 Geistiges Eigentum</h3><p>Inhalte, Logos, Marken und Darstellungen dieser Website sind geschützt. Eine Vervielfältigung ohne schriftliche Zustimmung ist nicht gestattet.</p></div>
+<div class="panel"><h3>§ 6 Haftung</h3><p>NextAnalytics Pro haftet nur bei Vorsatz und grober Fahrlässigkeit. Eine Haftung für Entscheidungen, die auf Basis der bereitgestellten Inhalte getroffen werden, ist ausgeschlossen.</p></div>
+<div class="panel"><h3>§ 7 Schlussbestimmungen</h3><p>Es gilt das Recht der Republik Polen. Gerichtsstand ist Warschau. Änderungen dieser Bedingungen bleiben vorbehalten. Stand: November 2026.</p></div>
+</section>
+<section id="cookies" hidden>
+<h2>Cookie-Richtlinie</h2>
+<div class="panel"><h3>Was sind Cookies?</h3><p>Cookies sind kleine Textdateien, die beim Besuch einer Website im Browser gespeichert werden. Sie ermöglichen den technischen Betrieb und die Wiedererkennung von Einstellungen.</p></div>
+<div class="panel"><h3>Welche Cookies verwenden wir?</h3><p>Ausschließlich technisch notwendige Cookies. Marketing-, Analyse- oder Tracking-Cookies werden nicht eingesetzt.</p>
+<table><thead><tr><th scope="col">Name</th><th scope="col">Zweck</th><th scope="col">Typ</th><th scope="col">Speicherdauer</th></tr></thead>
+<tbody><tr><td>nxa_session</td><td>Sitzungssteuerung der Website</td><td>Notwendig</td><td>bis Sitzungsende</td></tr>
+<tr><td>nxa_consent</td><td>Speichert Ihre Cookie-Auswahl</td><td>Notwendig</td><td>12 Monate</td></tr></tbody></table></div>
+<div class="panel"><h3>Cookies deaktivieren</h3><p>Sie können Cookies jederzeit in den Einstellungen Ihres Browsers (z. B. Chrome, Firefox, Safari) verwalten oder löschen. Ohne notwendige Cookies kann die Funktionsfähigkeit der Website eingeschränkt sein.</p></div>
+<div class="panel"><h3>Stand</h3><p>November 2026 · Fragen: <a href="mailto:privacy@kerdix-ai.pro" style="color:var(--a1)">privacy@kerdix-ai.pro</a></p></div>
+</section>
+</main>
+<footer>
+<div class="logo" style="justify-content:center"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><path d="M18 52 V12 L46 52 V12" fill="none" stroke="url(#grd)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 32 L52 12 M52 12 H40 M52 12 V24" fill="none" stroke="#5b7cfa" stroke-width="5" stroke-linecap="round"/></svg><span class="logo-text"><span class="brand">Next</span><span class="accent">Analytics Pro</span></span></div>
+<p class="note">Analyse- und Bildungsplattform für Krypto-Märkte · Ein Produkt von Kerdix Next für den deutschsprachigen Markt.</p>
+<nav aria-label="Fußzeilen-Navigation"><div class="flinks"><a href="#start">Start</a><a href="#wie">So funktioniert's</a><a href="#ueber">Über uns</a><a href="#leistungen">Leistungen</a><a href="#faq">FAQ</a><a href="#kontakt">Kontakt</a><a href="#datenschutz">Datenschutz</a><a href="#agb">AGB</a><a href="#cookies">Cookies</a></div></nav>
+<p class="small muted">© 2026 NextAnalytics Pro · Kerdix Next, Prosta 51, 00-838 Warschau, Polen · <a href="mailto:support@kerdix-ai.pro" style="color:var(--muted)">support@kerdix-ai.pro</a></p>
+</footer>
+<div id="cookiebar" role="region" aria-label="Cookie-Hinweis"><p>🍪 Wir verwenden ausschließlich technisch notwendige Cookies, um den Betrieb der Website sicherzustellen. Details in der <a href="#cookies">Cookie-Richtlinie</a>.</p><button class="btn" id="cookie-ok">Verstanden</button></div>
+<script>
+var ids=['start','wie','ueber','leistungen','faq','kontakt','datenschutz','agb','cookies'];
+function show(){var h=location.hash.replace('#','');if(ids.indexOf(h)<0)h='start';
+for(var i=0;i<ids.length;i++){document.getElementById(ids[i]).hidden=(ids[i]!==h);}
+var n=document.querySelectorAll('nav a');for(var j=0;j<n.length;j++){n[j].classList.toggle('active',n[j].getAttribute('href')==='#'+h);}
+window.scrollTo(0,0);}
+window.addEventListener('hashchange',show);show();
+document.getElementById('ea-form').addEventListener('submit',function(e){e.preventDefault();this.hidden=true;document.getElementById('form-ok').hidden=false;});
+var cbar=document.getElementById('cookie-ok');
+try{if(localStorage.getItem('nxa_consent')==='accepted'){document.getElementById('cookiebar').hidden=true;}else{cbar.addEventListener('click',function(){document.getElementById('cookiebar').hidden=true;try{localStorage.setItem('nxa_consent','accepted')}catch(err){}});}}catch(err){}
+</script>
+</body>
+</html>
